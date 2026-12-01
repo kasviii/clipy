@@ -2,11 +2,23 @@ import { isWindows } from "./platform";
 
 /**
  * The keycap for the last part of a hotkey (a `KeyboardEvent.code` name):
- * `KeyR` → "R", `Digit2` → "2", `ArrowUp` → "↑", `Numpad1` → "Num 1". The
- * Mac uses its menu symbols for the editing keys, Windows their names.
+ * `KeyR` → "R", `Digit2` → "2", `ArrowUp` → "↑", `BracketLeft` → "[",
+ * `Numpad1` → "Num 1". The Mac uses its menu symbols for the editing keys,
+ * Windows their names.
  */
 function keyLabel(code: string, windows: boolean): string {
   const shared: Record<string, string> = {
+    Minus: "-",
+    Equal: "=",
+    BracketLeft: "[",
+    BracketRight: "]",
+    Backslash: "\\",
+    Semicolon: ";",
+    Quote: "'",
+    Backquote: "`",
+    Comma: ",",
+    Period: ".",
+    Slash: "/",
     ArrowUp: "↑",
     ArrowDown: "↓",
     ArrowLeft: "←",
